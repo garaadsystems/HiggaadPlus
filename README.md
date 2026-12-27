@@ -91,10 +91,8 @@ HiggaadPlus will store users' text only if they opt in. Names, phone numbers and
 
 ## Licence
 
-Licences will be confirmed before the first release. The current plan is:
-
-- **Code:** MIT
-- **Word lists and datasets:** CC BY-SA 4.0
+- **Code:** [Apache License 2.0](LICENSE)
+- **Word lists and datasets:** planned as CC BY-SA 4.0, to be confirmed with the first data release
 
 ## Acknowledgements
 
